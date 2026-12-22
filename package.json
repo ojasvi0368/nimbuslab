@@ -1,0 +1,20 @@
+{
+  "name": "nimbuslab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NimbusLab - a mini IaaS console. Cloud Hackathon 2026, Problem 1.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:setup": "node scripts/setup-db.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "jsonwebtoken": "9.0.2",
+    "next": "^16.5.3",
+    "pg": "8.13.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
