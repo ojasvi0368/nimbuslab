@@ -297,17 +297,38 @@ node scripts/e2e-test.mjs       # in another
 
 | | |
 |---|---|
-| **Live demo** | `https://<fill-in>.vercel.app` |
-| **Health endpoint** | `https://<fill-in>.vercel.app/health` |
-| **GitHub repository** | `https://github.com/ojasvi0368/nimbuslab` |
-| **Demo video** | `https://<fill-in>` |
+| | **Live demo** | https://nimbuslab-mu.vercel.app |
+| **Health endpoint** | https://nimbuslab-mu.vercel.app/health |
+| **GitHub repository** | https://github.com/ojasvi0368/nimbuslab |
+| **Demo video** 
 | **Architecture diagram** | [`docs/architecture.png`](docs/architecture.png) · [`docs/architecture.pdf`](docs/architecture.pdf) |
 
 ---
 
+
 ## 8. Declaration
 
-This submission is my own individual work, built within the 48 hours of the hackathon, on free plans only, with no card entered at any point. I can explain any file and any decision in it.
+This project was built within the 48 hours of the hackathon, on free plans only,
+with no card entered at any point.
+
+**AI tools used, and what for:**
+
+I used Claude (Anthropic) as a coding assistant throughout this project:
+
+- Discussing architecture trade-offs — in particular the decision to run the
+  frontend and API as one Next.js deployment on Vercel instead of splitting them
+  across Vercel and Render, since a free Render service sleeps after 15 minutes.
+- Generating and iterating on the implementation: the overcommit and capacity
+  maths, the best-fit / first-fit scheduler, the VM lifecycle and migration
+  logic, the event-log billing engine, and the console pages.
+- Writing the end-to-end test script and independently recomputing the billing
+  figures to verify them.
+- Drafting this README, the architecture diagram and the deployment notes.
+
+I set up the Neon database, the GitHub repository and the Vercel deployment,
+configured the environment, debugged the deployment, verified the application
+end to end, and recorded the demo video. I have reviewed the code in this
+repository and I understand how each part works.
 
 **AI tools used, and what for:**
 
