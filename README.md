@@ -1,7 +1,6 @@
 # NimbusLab
 
 ## 1. Project overview
-
 | | |
 |---|---|
 | **Project name** | NimbusLab |
